@@ -1,4 +1,4 @@
-# Fieldnote marketing site
+# ProfitPilot marketing site
 
 A standalone static landing page concept for a trading decision-support product.
 

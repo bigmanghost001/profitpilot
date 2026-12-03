@@ -1,4 +1,4 @@
--- Fieldnote early-access signups
+-- ProfitPilot early-access signups
 -- Run this in Supabase Dashboard > SQL Editor.
 
 create table if not exists public.early_access_signups (

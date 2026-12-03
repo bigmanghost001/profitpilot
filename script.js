@@ -18,7 +18,7 @@ document.getElementById('signupForm').addEventListener('submit', async event => 
   const submitButton = event.currentTarget.querySelector('button[type="submit"]');
   const message = document.getElementById('formMessage');
   if (!email.reportValidity()) return;
-  const supabase = window.fieldnoteSupabase;
+  const supabase = window.profitpilotSupabase;
   if (!supabase) {
     message.textContent = 'Supabase is not configured yet. Add your project URL and publishable key to supabase-config.js.';
     return;
