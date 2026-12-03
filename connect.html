@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <meta name="description" content="Preview the Fieldnote account connection setup.">
+  <title>Connect an account — Fieldnote</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="connect-page">
+  <div class="announcement"><span class="announcement-dot"></span> Introducing Fieldnote <span class="announcement-copy">A more thoughtful trading workspace</span></div>
+  <header class="site-header connect-header">
+    <a class="brand" href="index.html" aria-label="Fieldnote home"><span class="brand-icon">f.</span>fieldnote</a>
+    <a class="connect-back" href="index.html">← Back to Fieldnote</a>
+  </header>
+  <main class="connect-main">
+    <a class="connect-return" href="index.html">← Home</a>
+    <div class="eyebrow"><span class="eyebrow-line"></span> ACCOUNT SETUP</div>
+    <h1>Bring your workspace<br><em>into focus.</em></h1>
+    <p class="connect-lead">Choose a platform to preview how a secure account connection could begin.</p>
+    <section class="connect-card" aria-labelledby="provider-heading">
+      <div class="connect-card-heading"><div><span class="mono muted">STEP 01 / PROVIDER</span><h2 id="provider-heading">Choose your platform</h2></div><span class="connect-step">1 of 2</span></div>
+      <div class="provider-list" role="group" aria-label="Available platform previews">
+        <button class="provider-option" type="button" data-provider="TradingView" aria-pressed="false"><span class="provider-mark mark-tv">T</span><span><strong>TradingView</strong><small>Charts and market analysis</small></span><span class="provider-check" aria-hidden="true">✓</span></button>
+        <button class="provider-option" type="button" data-provider="MetaTrader 5" aria-pressed="false"><span class="provider-mark mark-mt">M</span><span><strong>MetaTrader 5</strong><small>Trading platform</small></span><span class="provider-check" aria-hidden="true">✓</span></button>
+        <button class="provider-option" type="button" data-provider="Other platform" aria-pressed="false"><span class="provider-mark mark-other">+</span><span><strong>Another platform</strong><small>Tell us what you use</small></span><span class="provider-check" aria-hidden="true">✓</span></button>
+      </div>
+      <div class="connect-notice" id="connectNotice" aria-live="polite"><span class="notice-icon">i</span><p><strong>Preview only</strong><br>This demo does not connect to a broker or transfer account data. Never enter account passwords here.</p></div>
+      <button class="button button-dark connect-continue" id="connectContinue" type="button" disabled>Continue <span>→</span></button>
+      <p class="connect-status" id="connectStatus" aria-live="polite">Select a platform to continue.</p>
+    </section>
+    <p class="connect-footnote">Account authorization should use the provider’s official sign-in flow. Fieldnote will never ask you to share your trading password.</p>
+  </main>
+  <footer class="connect-footer"><a class="brand footer-brand" href="index.html"><span class="brand-icon">f.</span>fieldnote</a><span>SIMULATED SETUP · NO ACCOUNT CONNECTION</span></footer>
+  <script src="connect.js"></script>
+</body>
+</html>
